@@ -170,13 +170,37 @@
               >
             </h2>
             <div class="profile-heading-actions">
-              <span
-                class="profile-title-icon"
-                title="Viral member"
-                role="img"
-                aria-label="Viral member"
-                ><img src="assets/icons/sparkles.svg" alt="" aria-hidden="true"
-              /></span>
+              <details class="viral-tooltip">
+                <summary
+                  class="profile-title-icon"
+                  title="Viral member"
+                  aria-label="Viral member"
+                  aria-controls="viral-member-info"
+                  ><img
+                    src="assets/icons/sparkles.svg"
+                    alt=""
+                    aria-hidden="true"
+                /></summary>
+                <div
+                  class="viral-popover"
+                  id="viral-member-info"
+                  role="dialog"
+                  aria-labelledby="viral-member-title"
+                >
+                  <button
+                    class="viral-popover-close"
+                    type="button"
+                    aria-label="Close viral member information"
+                  >
+                    Close
+                  </button>
+                  <h3 id="viral-member-title">Viral member</h3>
+                  <p>
+                    This badge highlights creators whose posts have reached a
+                    wide audience in the Artnika community.
+                  </p>
+                </div>
+              </details>
               <input
                 class="sr profile-visibility-input"
                 type="checkbox"
@@ -263,6 +287,29 @@
     <footer class="page-footer">
       Artnika • Ang tugong ng artista sa pagkasining ng taong buhay
     </footer>
+    <script>
+      const viralDetails = document.querySelector(".viral-tooltip");
+      const viralTrigger = viralDetails.querySelector("summary");
+      const viralClose = viralDetails.querySelector(".viral-popover-close");
+
+      viralClose.addEventListener("click", () => {
+        viralDetails.open = false;
+        viralTrigger.focus();
+      });
+
+      document.addEventListener("click", (event) => {
+        if (viralDetails.open && !viralDetails.contains(event.target)) {
+          viralDetails.open = false;
+        }
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && viralDetails.open) {
+          viralDetails.open = false;
+          viralTrigger.focus();
+        }
+      });
+    </script>
   </body>
 
   <!-- Artnika color palette (photos/images excluded):
