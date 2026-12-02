@@ -26,9 +26,6 @@ svg{display:block;width:1em;height:1em;fill:none;stroke:currentColor;stroke-widt
 .side-link:hover,.side-link[aria-current]{background:var(--yellow-bright);color:var(--teal)}
 .side-link:active{background:#fff}
 .side-icon{width:43.2px;height:43.2px;flex:0 0 43.2px;display:grid;place-items:center;border-radius:50%;background:#fff;color:var(--teal);font-size:1.2rem}
-@keyframes sidebar-fade-desktop{from{opacity:0}to{opacity:1}}
-@keyframes sidebar-fade-mobile{from{opacity:0}to{opacity:1}}
-
 .page-content{grid-area:m;position:relative;z-index:1;min-width:0;padding:var(--pad);padding-right:calc(var(--pad) + 12px)}
 .page-footer{grid-area:f;padding:19.2px;text-align:center;font-size:.85rem;color:rgba(38,63,64,.75)}
 .page-title{margin:0 0 21.6px;color:#fff;font-size:clamp(1.5rem,3vw,2rem)}
@@ -257,7 +254,7 @@ body:has(#c9:checked) label[for=c9]{border-color:var(--yellow)}
   body{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "m" "s" "f"}
   .site-header{position:static}
   body:has(.chat-dock) .site-header{position:sticky;top:0;z-index:20}
-  .sidebar{position:static;height:auto;align-self:auto;flex-direction:row;gap:7.2px;padding:9.6px;justify-content:space-around;animation:sidebar-fade-mobile .2s ease-out both}
+  .sidebar{position:static;height:auto;align-self:auto;flex-direction:row;gap:7.2px;padding:9.6px;justify-content:space-around}
   .side-link{flex:1;min-height:62.4px;flex-direction:column;gap:2.4px;padding:7.2px 4.8px;border-radius:19.2px;font-size:.72rem;justify-content:center}
   .side-icon{width:33.6px;height:33.6px;flex-basis:33.6px;font-size:1rem}
   .create-form{grid-template-columns:1fr}.create-actions .button{flex:1}
@@ -291,7 +288,6 @@ body:has(#sb:checked) .side-toggle .asset-icon{transform:rotate(180deg)}
 @property --side{syntax:"<length>";inherits:true;initial-value:210px}
 body{transition:--side .35s ease}
 @media (min-width:865px){
-  .sidebar{animation:sidebar-fade-desktop .2s ease-out both}
   .side-link{padding-left:14.4px;transition:background .15s,color .15s,padding .35s ease,gap .35s ease}
   .side-link span:not(.side-icon){white-space:nowrap;overflow:hidden;max-width:180px;transition:max-width .35s ease,opacity .25s ease}
   body:has(#sb:checked) .side-link{padding-left:18.4px;gap:0}
