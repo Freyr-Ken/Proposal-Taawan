@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feed | Artnika</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <svg class="sprite" aria-hidden="true">
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+      </symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14" />
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M4 5h16v11H9l-5 4z" />
+      </symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24">
+        <path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4z" />
+        <path d="M10 21h4" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" />
+        <path d="M20 20l-4-4" />
+      </symbol>
+      <symbol id="i-cog" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3" />
+        <path
+          d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"
+        />
+      </symbol>
+      <symbol id="i-send" viewBox="0 0 24 24">
+        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4z" />
+      </symbol>
+      <symbol id="i-image" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="16" rx="2" />
+        <circle cx="9" cy="10" r="2" />
+        <path d="M21 16l-5-5-9 9" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24">
+        <path d="M4 8h3l2-3h6l2 3h3v11H4z" />
+        <circle cx="12" cy="13" r="3.5" />
+      </symbol>
+      <symbol id="i-back" viewBox="0 0 24 24">
+        <path d="M15 6l-6 6 6 6" />
+      </symbol>
+    </svg>
+    <header class="site-header">
+      <a class="brand" href="gallery.html">Artnika</a>
+      <nav class="header-actions" aria-label="Quick navigation">
+        <a
+          class="header-action"
+          href="notifications.html"
+          title="Notifications"
+          aria-label="Notifications"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#i-bell" /></svg></a
+        ><a
+          class="header-action"
+          href="search.html"
+          title="Search"
+          aria-label="Search"
+          ><img
+            class="asset-icon"
+            src="assets/icons/search.svg"
+            alt=""
+            aria-hidden="true" /></a
+        ><a
+          class="header-action"
+          href="create.html"
+          title="Create"
+          aria-label="Create"
+          ><img
+            class="asset-icon"
+            src="assets/icons/add.svg"
+            alt=""
+            aria-hidden="true" /></a
+        ><a
+          class="header-action"
+          href="settings.html"
+          title="Settings"
+          aria-label="Settings"
+          ><img
+            class="asset-icon"
+            src="assets/icons/settings.svg"
+            alt=""
+            aria-hidden="true"
+        /></a>
+      </nav>
+    </header>
+    <nav class="sidebar" aria-label="Main navigation">
+      <input
+        class="sr"
+        type="checkbox"
+        id="sb"
+        aria-label="Minimize sidebar"
+      /><label class="side-toggle" for="sb" title="Minimize or maximize sidebar"
+        ><img
+          class="asset-icon"
+          src="assets/icons/angle-circle-left.svg"
+          alt=""
+          aria-hidden="true" /></label
+      ><a class="side-link" href="index.html"
+        ><span class="side-icon"
+          ><img
+            class="asset-icon"
+            src="assets/icons/circle-user.svg"
+            alt=""
+            aria-hidden="true" /></span
+        ><span>User</span></a
+      ><a class="side-link" href="gallery.html" aria-current="page"
+        ><span class="side-icon"
+          ><img
+            class="asset-icon"
+            src="assets/icons/browser.svg"
+            alt=""
+            aria-hidden="true" /></span
+        ><span>Feed</span></a
+      ><a class="side-link" href="create.html"
+        ><span class="side-icon"
+          ><img
+            class="asset-icon"
+            src="assets/icons/add.svg"
+            alt=""
+            aria-hidden="true" /></span
+        ><span>Create</span></a
+      ><a class="side-link" href="chats.html"
+        ><span class="side-icon"
+          ><img
+            class="asset-icon"
+            src="assets/icons/comment-alt.svg"
+            alt=""
+            aria-hidden="true" /></span
+        ><span>Chats</span></a
+      >
+    </nav>
+    <main class="page-content">
+      <section class="feed" aria-labelledby="t">
+        <div class="gallery-toolbar">
+          <h2 class="sr" id="t">Feed</h2>
+          <div class="view-switch">
+            <select id="view" name="view" aria-label="Feed view">
+              <option value="gallery">Gallery view</option>
+              <option value="list">List view</option></select
+            ><img
+              class="view-switch-icon"
+              src="assets/icons/angle-small-down.svg"
+              alt=""
+              aria-hidden="true"
+            /><label
+              class="view-switch-hitbox"
+              for="view"
+              aria-hidden="true"
+            ></label>
+          </div>
+          <form class="search-row toolbar-search" role="search" action="#">
+            <input
+              class="search-input"
+              id="gallery-search"
+              type="search"
+              placeholder="Find post"
+              aria-label="Find post"
+            /><button class="search-submit" type="button" aria-label="Search">
+              <img
+                class="asset-icon"
+                src="assets/icons/search.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+          </form>
+        </div>
+        <div class="gallery-layout">
+          <div class="gallery-grid">
+            <article
+              class="gallery-card"
+              data-type="photo"
+              data-medium="illustration"
+              data-tags="blogs"
+            >
+              <h3>Self-Portrait</h3>
+              <div
+                class="gallery-image"
+                role="img"
+                aria-label="Photo placeholder"
+              >
+                <img src="assets/images/Ken.png" />
+              </div>
+              <p class="small-text">
+                This is just a little sketch I made, will be more soon!
+              </p>
+            </article>
+            <article
+              class="gallery-card"
+              data-type="video"
+              data-medium="video"
+              data-tags="tutorial"
+            >
+              <h3>Chocolate Pancake</h3>
+              <div
+                class="gallery-image"
+                role="img"
+                aria-label="Chocolate Pancake video thumbnail"
+              >
+                <img src="assets/images/Choco_pancake.jpg" />
+                <div class="video-thumbnail-icon" aria-hidden="true">
+                  <img src="assets/icons/play-circle.svg" alt="" />
+                </div>
+              </div>
+              <p class="small-text">
+                It's chocolate! It's pancake! This is a simple recipe for a
+                delicious treat, artbook reveal!
+              </p>
+            </article>
+            <article
+              class="gallery-card"
+              data-type="video"
+              data-medium="video"
+              data-tags="poetry drama"
+            >
+              <h3>Spoken Word Poetry; To be the master of my own mind</h3>
+              <div
+                class="gallery-image"
+                role="img"
+                aria-label="Video 2 thumbnail"
+              >
+                <img src="assets/images/Ken2.jpg" />
+                <div class="video-thumbnail-icon" aria-hidden="true">
+                  <img src="assets/icons/play-circle.svg" alt="" />
+                </div>
+              </div>
+              <p class="small-text">
+                Therefore it is, therefore I am. This is a spoken word
+                performance by yours truly.
+              </p>
+            </article>
+            <article
+              class="gallery-card"
+              data-type="photo"
+              data-medium="sculpture"
+              data-tags="timelapse engineering"
+            >
+              <h3>Mini-sculpture of the Baguio cathedral</h3>
+              <div
+                class="gallery-image"
+                role="img"
+                aria-label="Photo placeholder"
+              >
+                <img src="assets/images/Baguio_cathedral.jpg" />
+              </div>
+              <p class="small-text">
+                A small sculpture of the Baguio cathedral, created using
+                traditional philippine techniques.
+              </p>
+            </article>
+            <article
+              class="gallery-card"
+              data-type="photo"
+              data-medium="painting"
+            >
+              <h3>Photo 3</h3>
+              <div
+                class="gallery-image"
+                role="img"
+                aria-label="Photo placeholder"
+              >
+                Photo preview
+              </div>
+              <p class="small-text">Cogito ergo sum</p>
+            </article>
+            <article class="gallery-card" data-type="video" data-medium="video">
+              <h3>Video 3</h3>
+              <div class="gallery-image" role="img" aria-label="Video preview">
+                Video preview
+              </div>
+              <p class="small-text">Cogito ergo sum</p>
+            </article>
+            <article
+              class="gallery-card"
+              data-type="photo"
+              data-medium="painting"
+            >
+              <h3>Photo 4</h3>
+              <div
+                class="gallery-image"
+                role="img"
+                aria-label="Photo placeholder"
+              >
+                Photo preview
+              </div>
+              <p class="small-text">Cogito ergo sum</p>
+            </article>
+            <article class="gallery-card" data-type="video" data-medium="video">
+              <h3>Video 4</h3>
+              <div class="gallery-image" role="img" aria-label="Video preview">
+                Video preview
+              </div>
+              <p class="small-text">Cogito ergo sum</p>
+            </article>
+            <article
+              class="gallery-card"
+              data-type="photo"
+              data-medium="painting"
+            >
+              <h3>Photo 5</h3>
+              <div
+                class="gallery-image"
+                role="img"
+                aria-label="Photo placeholder"
+              >
+                Photo preview
+              </div>
+              <p class="small-text">Cogito ergo sum</p>
+            </article>
+            <article class="gallery-card" data-type="video" data-medium="video">
+              <h3>Video 5</h3>
+              <div class="gallery-image" role="img" aria-label="Video preview">
+                Video preview
+              </div>
+              <p class="small-text">Cogito ergo sum</p>
+            </article>
+            <article
+              class="gallery-card"
+              data-type="photo"
+              data-medium="painting"
+            >
+              <h3>Photo 6</h3>
+              <div
+                class="gallery-image"
+                role="img"
+                aria-label="Photo placeholder"
+              >
+                Photo preview
+              </div>
+              <p class="small-text">Cogito ergo sum</p>
+            </article>
+            <article class="gallery-card" data-type="video" data-medium="video">
+              <h3>Video 6</h3>
+              <div class="gallery-image" role="img" aria-label="Video preview">
+                Video preview
+              </div>
+              <p class="small-text">Cogito ergo sum</p>
+            </article>
+          </div>
+          <aside class="filter-panel" aria-label="Feed filters">
+            <div class="form-field">
+              <label for="f-type">Type</label
+              ><select class="field" id="f-type" name="type">
+                <option value="all">All types</option>
+                <option value="photo">Photos</option>
+                <option value="video">Video</option>
+              </select>
+            </div>
+            <details class="multi-filter">
+              <summary>Mediums</summary>
+              <div class="disclosure-panel">
+                <div class="disclosure-inner">
+                  <div class="filter-options">
+                    <label class="filter-option"
+                      ><input
+                        id="medium-painting"
+                        type="checkbox"
+                        name="medium"
+                        value="painting"
+                      />Painting</label
+                    >
+                    <label class="filter-option"
+                      ><input
+                        id="medium-sculpture"
+                        type="checkbox"
+                        name="medium"
+                        value="sculpture"
+                      />Sculpture</label
+                    >
+                    <label class="filter-option"
+                      ><input
+                        id="medium-behind-the-scenes"
+                        type="checkbox"
+                        name="medium"
+                        value="behind-the-scenes"
+                      />Behind The Scenes</label
+                    >
+                    <label class="filter-option"
+                      ><input
+                        id="medium-animated-2d"
+                        type="checkbox"
+                        name="medium"
+                        value="animated-2d"
+                      />Animated (2D)</label
+                    >
+                    <label class="filter-option"
+                      ><input
+                        id="medium-animated-3d"
+                        type="checkbox"
+                        name="medium"
+                        value="animated-3d"
+                      />Animated (3D)</label
+                    >
+                    <label class="filter-option"
+                      ><input
+                        id="medium-animated-misc"
+                        type="checkbox"
+                        name="medium"
+                        value="animated-misc"
+                      />Animated (Misc.)</label
+                    >
+                    <label class="filter-option"
+                      ><input
+                        id="medium-illustration"
+                        type="checkbox"
+                        name="medium"
+                        value="illustration"
+                      />Illustration</label
+                    >
+                    <label class="filter-option"
+                      ><input
+                        id="medium-video"
+                        type="checkbox"
+                        name="medium"
+                        value="video"
+                      />Video</label
+                    >
+                  </div>
+                </div>
+              </div>
+            </details>
+            <details class="multi-filter">
+              <summary>Tags</summary>
+              <div class="disclosure-panel">
+                <div class="disclosure-inner">
+                  <label class="sr" for="f-tags">Select tags</label>
+                  <select
+                    class="field tag-select"
+                    id="f-tags"
+                    name="tags"
+                    multiple
+                    size="7"
+                    aria-describedby="gallery-tag-help"
+                  >
+                    <option value="fantasy">Fantasy</option>
+                    <option value="abstract">Abstract</option>
+                    <option value="comedy">Comedy</option>
+                    <option value="drama">Drama</option>
+                    <option value="tragedy">Tragedy</option>
+                    <option value="thriller">Thriller</option>
+                    <option value="horror">Horror</option>
+                    <option value="absurdist">Absurdist</option>
+                    <option value="introspective">Introspective</option>
+                    <option value="slice-of-life">Slice of Life</option>
+                    <option value="blogs">Blogs</option>
+                    <option value="tutorial">Tutorial</option>
+                    <option value="poetry">Poetry</option>
+                    <option value="timelapse">Timelapse</option>
+                    <option value="engineering">Engineering</option>
+                  </select>
+                  <p class="filter-help" id="gallery-tag-help">
+                    Ctrl/Command-click to select multiple; type to jump to a
+                    tag.
+                  </p>
+                </div>
+              </div>
+            </details>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="page-footer">
+      Artnika • Ang tugong ng artista sa pagkasining ng taong buhay
+    </footer>
+  </body>
+</html>

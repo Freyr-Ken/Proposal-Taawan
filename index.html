@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile | Artnika</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="index-page">
+    <svg class="sprite" aria-hidden="true">
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+      </symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14" />
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M4 5h16v11H9l-5 4z" />
+      </symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24">
+        <path d="M6 17V11a6 6 0 0 1 12 0v6l2 2H4z" />
+        <path d="M10 21h4" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="7" />
+        <path d="M20 20l-4-4" />
+      </symbol>
+      <symbol id="i-cog" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="3" />
+        <path
+          d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"
+        />
+      </symbol>
+      <symbol id="i-send" viewBox="0 0 24 24">
+        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4z" />
+      </symbol>
+      <symbol id="i-image" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="16" rx="2" />
+        <circle cx="9" cy="10" r="2" />
+        <path d="M21 16l-5-5-9 9" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24">
+        <path d="M4 8h3l2-3h6l2 3h3v11H4z" />
+        <circle cx="12" cy="13" r="3.5" />
+      </symbol>
+      <symbol id="i-back" viewBox="0 0 24 24">
+        <path d="M15 6l-6 6 6 6" />
+      </symbol>
+    </svg>
+    <header class="site-header">
+      <a class="brand" href="gallery.html">Artnika</a>
+      <nav class="header-actions" aria-label="Quick navigation">
+        <a
+          class="header-action"
+          href="notifications.html"
+          title="Notifications"
+          aria-label="Notifications"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#i-bell" /></svg></a
+        ><a
+          class="header-action"
+          href="search.html"
+          title="Search"
+          aria-label="Search"
+          ><img
+            class="asset-icon"
+            src="assets/icons/search.svg"
+            alt=""
+            aria-hidden="true" /></a
+        ><a
+          class="header-action"
+          href="create.html"
+          title="Create"
+          aria-label="Create"
+          ><img
+            class="asset-icon"
+            src="assets/icons/add.svg"
+            alt=""
+            aria-hidden="true" /></a
+        ><a
+          class="header-action"
+          href="settings.html"
+          title="Settings"
+          aria-label="Settings"
+          ><img
+            class="asset-icon"
+            src="assets/icons/settings.svg"
+            alt=""
+            aria-hidden="true"
+        /></a>
+      </nav>
+    </header>
+    <nav class="sidebar" aria-label="Main navigation">
+      <input
+        class="sr"
+        type="checkbox"
+        id="sb"
+        aria-label="Minimize sidebar"
+      /><label class="side-toggle" for="sb" title="Minimize or maximize sidebar"
+        ><img
+          class="asset-icon"
+          src="assets/icons/angle-circle-left.svg"
+          alt=""
+          aria-hidden="true" /></label
+      ><a class="side-link" href="index.html" aria-current="page"
+        ><span class="side-icon"
+          ><img
+            class="asset-icon"
+            src="assets/icons/circle-user.svg"
+            alt=""
+            aria-hidden="true" /></span
+        ><span>User</span></a
+      ><a class="side-link" href="gallery.html"
+        ><span class="side-icon"
+          ><img
+            class="asset-icon"
+            src="assets/icons/browser.svg"
+            alt=""
+            aria-hidden="true" /></span
+        ><span>Feed</span></a
+      ><a class="side-link" href="create.html"
+        ><span class="side-icon"
+          ><img
+            class="asset-icon"
+            src="assets/icons/add.svg"
+            alt=""
+            aria-hidden="true" /></span
+        ><span>Create</span></a
+      ><a class="side-link" href="chats.html"
+        ><span class="side-icon"
+          ><img
+            class="asset-icon"
+            src="assets/icons/comment-alt.svg"
+            alt=""
+            aria-hidden="true" /></span
+        ><span>Chats</span></a
+      >
+    </nav>
+    <main class="page-content">
+      <div class="index-layout">
+        <section aria-labelledby="t" class="profile-stack">
+          <div class="profile-heading">
+            <h2 id="t">
+              <span class="profile-name"
+                ><span class="profile-name-visible">user</span
+                ><span class="profile-name-mask" aria-hidden="true"
+                  >****</span
+                ></span
+              ><span class="user-tag" title="User tag"
+                ><span class="user-tag-visible">#userx0001</span
+                ><span class="user-tag-mask" aria-hidden="true"
+                  >*********</span
+                ></span
+              >
+            </h2>
+            <div class="profile-heading-actions">
+              <span
+                class="profile-title-icon"
+                title="Viral member"
+                role="img"
+                aria-label="Viral member"
+                ><img src="assets/icons/sparkles.svg" alt="" aria-hidden="true"
+              /></span>
+              <input
+                class="sr profile-visibility-input"
+                type="checkbox"
+                id="profile-visibility"
+                aria-label="Toggle profile visibility"
+              />
+              <label
+                class="profile-title-icon profile-visibility"
+                for="profile-visibility"
+                title="Visibility"
+                ><img
+                  class="eye-open"
+                  src="assets/icons/eye.svg"
+                  alt=""
+                  aria-hidden="true" /><img
+                  class="eye-closed"
+                  src="assets/icons/eye-crossed.svg"
+                  alt=""
+                  aria-hidden="true"
+              /></label>
+            </div>
+          </div>
+          <section class="profile-feature" aria-label="Profile overview">
+            <label class="avatar-placeholder" title="Change profile photo"
+              ><img
+                class="avatar-placeholder-icon"
+                src="assets/icons/circle-user.svg"
+                alt=""
+                aria-hidden="true"
+              /><input
+                class="cover"
+                type="file"
+                accept="image/*"
+                required
+                aria-label="Change profile photo"
+              /><span class="avatar-hint"
+                ><span class="h1"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#i-camera" /></svg
+                  >Change photo</span
+                ><span class="h2"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#i-camera" /></svg
+                  >Photo chosen</span
+                ></span
+              ></label
+            >
+            <div class="profile-feature-actions">
+              <a class="button" href="create.html">New Post</a
+              ><a class="button" href="settings.html">Edit Info</a>
+            </div>
+          </section>
+          <section class="panel empty-state">
+            <h2>Latest Posts</h2>
+            <p class="muted">Nothing to see here!</p>
+          </section>
+        </section>
+        <aside class="updates" aria-label="Updates">
+          <h2>Updates</h2>
+          <article class="update-item">
+            <h3>Welcome to Artnika</h3>
+            <p>
+              Your profile is ready. Add a photo and share your first post
+              whenever you like.
+            </p>
+          </article>
+          <article class="update-item">
+            <h3>New: List view</h3>
+            <p>
+              Switch between Gallery and List view on the Feed to browse your
+              way.
+            </p>
+          </article>
+          <article class="update-item">
+            <h3>Community challenge</h3>
+            <p>
+              This week's theme is <strong>Drama</strong>. Post your entry by
+              Sunday to join in.
+            </p>
+          </article>
+        </aside>
+      </div>
+    </main>
+    <footer class="page-footer">
+      Artnika • Ang tugong ng artista sa pagkasining ng taong buhay
+    </footer>
+  </body>
+
+  <!-- Artnika color palette (photos/images excluded):
+  Sage   #B9CCA5  page background
+  Olive  #75846A  sidebar, feed previews, upload box, hover on notifications and recommendations
+  Teal   #376F72  header, profile box, view switch
+  Brown  #46413D  filter panel, chat windows, borders, hover on cards
+  Gray   #777777  panels and cards
+  Yellow #E9DF80  buttons, nav links, hover borders (bright #F1E85A on hover)
+  Ink    #263F40  body text
+  Pale   #D5DFE6  secondary button, hover on fields
+  White  #FFFFFF  text and icon circles
+--></html>
