@@ -446,34 +446,60 @@
               <summary>Tags</summary>
               <div class="disclosure-panel">
                 <div class="disclosure-inner">
-                  <label class="sr" for="f-tags">Select tags</label>
-                  <select
-                    class="field tag-select"
-                    id="f-tags"
-                    name="tags"
-                    multiple
-                    size="7"
+                  <div
+                    class="tag-options"
+                    role="group"
+                    aria-label="Tags"
                     aria-describedby="gallery-tag-help"
                   >
-                    <option value="fantasy">Fantasy</option>
-                    <option value="abstract">Abstract</option>
-                    <option value="comedy">Comedy</option>
-                    <option value="drama">Drama</option>
-                    <option value="tragedy">Tragedy</option>
-                    <option value="thriller">Thriller</option>
-                    <option value="horror">Horror</option>
-                    <option value="absurdist">Absurdist</option>
-                    <option value="introspective">Introspective</option>
-                    <option value="slice-of-life">Slice of Life</option>
-                    <option value="blogs">Blogs</option>
-                    <option value="tutorial">Tutorial</option>
-                    <option value="poetry">Poetry</option>
-                    <option value="timelapse">Timelapse</option>
-                    <option value="engineering">Engineering</option>
-                  </select>
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="fantasy" />Fantasy</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="abstract" />Abstract</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="comedy" />Comedy</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="drama" />Drama</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="tragedy" />Tragedy</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="thriller" />Thriller</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="horror" />Horror</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="absurdist" />Absurdist</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="introspective" />Introspective</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="slice-of-life" />Slice of Life</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="blogs" />Blogs</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="tutorial" />Tutorial</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="poetry" />Poetry</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="timelapse" />Timelapse</label
+                    >
+                    <label class="tag-option"
+                      ><input class="sr" type="checkbox" name="tag" value="engineering" />Engineering</label
+                    >
+                  </div>
                   <p class="filter-help" id="gallery-tag-help">
-                    Ctrl/Command-click to select multiple; type to jump to a
-                    tag.
+                    Select any tags; uncheck a tag to remove it from the filter.
                   </p>
                 </div>
               </div>

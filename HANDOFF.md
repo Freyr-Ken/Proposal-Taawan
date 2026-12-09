@@ -13,7 +13,7 @@
 - **Course & Section:** HUMCOM1 - IDA1
 - **Root Folder Name:** Proposal, Taawan
 - **Date of Week 1 Check:** 11/11/2026
-- **No-Switch Policy:** [ ] I understand that my theme is LOCKED after the Week 1 check and I cannot change it later.
+- **No-Switch Policy:** [/] I understand that my theme is LOCKED after the Week 1 check and I cannot change it later.
 
 ---
 
@@ -115,12 +115,12 @@ Proposal, Taawan/
 
 - [/] **Week 1:** Folder created, :root tokens added, proposal written
 - [/] **Week 2:** Semantic HTML, 4-link navigation, form card, centered layout
-- [ ] **Week 3:** Fixing details with CSS and general layout, sidebar minimize and maximize
-- [ ] **Week 4:** text-based icons as placeholder, hover animations, search bars
-- [ ] **Week 5:** Proper icons, sample gallery, visibillity feature, tooltip, chats rearrange
-- [ ] **Week 6:** Tags, Mediums, sample texts
-- [ ] **Week 7:** 
-- [ ] **Week 8:** 
+- [/] **Week 3:** Fixing details with CSS and general layout, sidebar minimize and maximize
+- [/] **Week 4:** text-based icons as placeholder, hover animations, search bars
+- [/] **Week 5:** Proper icons, sample gallery, visibillity feature, tooltip, chats rearrange
+- [/] **Week 6:** Tags, Mediums, sample texts
+- [/] **Week 7:** Bug fixing
+- [/] **Week 8:** Github Integration, final fixes
 
 ---
 

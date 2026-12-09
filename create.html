@@ -251,33 +251,136 @@
               </div>
             </div>
             <div class="form-field wide">
-              <label for="create-tags">Tags</label>
-              <select
-                class="field tag-select"
-                id="create-tags"
-                name="tags[]"
-                multiple
-                size="6"
+              <span class="field-label" id="create-tags-label">Tags</span>
+              <div
+                class="tag-options"
+                role="group"
+                aria-labelledby="create-tags-label"
                 aria-describedby="create-tag-help"
               >
-                <option value="fantasy">Fantasy</option>
-                <option value="abstract">Abstract</option>
-                <option value="comedy">Comedy</option>
-                <option value="drama">Drama</option>
-                <option value="tragedy">Tragedy</option>
-                <option value="thriller">Thriller</option>
-                <option value="horror">Horror</option>
-                <option value="absurdist">Absurdist</option>
-                <option value="introspective">Introspective</option>
-                <option value="slice-of-life">Slice of Life</option>
-                <option value="blogs">Blogs</option>
-                <option value="tutorial">Tutorial</option>
-                <option value="poetry">Poetry</option>
-                <option value="timelapse">Timelapse</option>
-                <option value="engineering">Engineering</option>
-              </select>
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="fantasy"
+                  />Fantasy</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="abstract"
+                  />Abstract</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="comedy"
+                  />Comedy</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="drama"
+                  />Drama</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="tragedy"
+                  />Tragedy</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="thriller"
+                  />Thriller</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="horror"
+                  />Horror</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="absurdist"
+                  />Absurdist</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="introspective"
+                  />Introspective</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="slice-of-life"
+                  />Slice of Life</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="blogs"
+                  />Blogs</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="tutorial"
+                  />Tutorial</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="poetry"
+                  />Poetry</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="timelapse"
+                  />Timelapse</label
+                >
+                <label class="tag-option"
+                  ><input
+                    class="sr"
+                    type="checkbox"
+                    name="tags[]"
+                    value="engineering"
+                  />Engineering</label
+                >
+              </div>
               <p class="filter-help" id="create-tag-help">
-                Ctrl/Command-click to select multiple; type to jump to a tag.
+                Select any tags; uncheck a tag to remove it.
               </p>
             </div>
             <div class="form-field">

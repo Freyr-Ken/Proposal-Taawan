@@ -143,9 +143,10 @@ body:has(#profile-visibility:checked) .profile-title-icon .eye-closed{display:bl
 .filter-options{padding:0 0 0 8px;display:grid;gap:8px;overflow:visible;font-weight:400}
 .filter-option{display:flex;align-items:flex-start;gap:9.6px;font-size:.88rem;line-height:1.35;cursor:pointer}
 .filter-option input{width:16px;height:16px;flex:0 0 16px;margin:2px 0 0;accent-color:var(--yellow)}
-select.tag-select[multiple]{min-height:180px;padding:8px;overflow-y:auto;background-image:none;cursor:pointer}
-.tag-select option{padding:4.8px 7.2px;background:#fff;color:var(--ink)}
-.tag-select option:checked{background:var(--pale);color:var(--ink)}
+.tag-options{height:180px;max-height:180px;padding:8px;overflow-y:auto;border:2.4px solid transparent;border-radius:14.4px;background:#fff;color:var(--ink);font-weight:400}
+.tag-option{position:relative;display:block;padding:4.8px 7.2px;color:var(--ink);font-size:.88rem;line-height:1.4;font-weight:400;cursor:pointer}
+.tag-option:hover,.tag-option:has(input:checked){background:var(--pale)}
+.tag-option:focus-within{outline:2px solid var(--teal);outline-offset:-2px}
 .filter-help{margin:0;color:rgba(255,255,255,.75);font-size:.76rem;font-weight:400;line-height:1.35}
 
 .gallery-layout:has(#f-type option[value="photo"]:checked) .gallery-card[data-type="video"],
@@ -154,11 +155,11 @@ select.tag-select[multiple]{min-height:180px;padding:8px;overflow-y:auto;backgro
 .gallery-layout:has(input[name="medium"]:checked):not(:has(#medium-sculpture:checked)) .gallery-card[data-medium="sculpture"],
 .gallery-layout:has(input[name="medium"]:checked):not(:has(#medium-illustration:checked)) .gallery-card[data-medium="illustration"],
 .gallery-layout:has(input[name="medium"]:checked):not(:has(#medium-video:checked)) .gallery-card[data-medium="video"]{display:none}
-.gallery-layout:has(#f-tags option:checked) .gallery-card:not([data-tags]),
-.gallery-layout:has(#f-tags option:checked):not(:has(#f-tags option[value="blogs"]:checked)) .gallery-card[data-tags~="blogs"],
-.gallery-layout:has(#f-tags option:checked):not(:has(#f-tags option[value="tutorial"]:checked)) .gallery-card[data-tags~="tutorial"],
-.gallery-layout:has(#f-tags option:checked):not(:has(#f-tags option[value="poetry"]:checked,#f-tags option[value="drama"]:checked)) .gallery-card[data-tags~="poetry"][data-tags~="drama"],
-.gallery-layout:has(#f-tags option:checked):not(:has(#f-tags option[value="timelapse"]:checked,#f-tags option[value="engineering"]:checked)) .gallery-card[data-tags~="timelapse"][data-tags~="engineering"]{display:none}
+.gallery-layout:has(input[name="tag"]:checked) .gallery-card:not([data-tags]),
+.gallery-layout:has(input[name="tag"]:checked):not(:has(input[name="tag"][value="blogs"]:checked)) .gallery-card[data-tags~="blogs"],
+.gallery-layout:has(input[name="tag"]:checked):not(:has(input[name="tag"][value="tutorial"]:checked)) .gallery-card[data-tags~="tutorial"],
+.gallery-layout:has(input[name="tag"]:checked):not(:has(input[name="tag"][value="poetry"]:checked,input[name="tag"][value="drama"]:checked)) .gallery-card[data-tags~="poetry"][data-tags~="drama"],
+.gallery-layout:has(input[name="tag"]:checked):not(:has(input[name="tag"][value="timelapse"]:checked,input[name="tag"][value="engineering"]:checked)) .gallery-card[data-tags~="timelapse"][data-tags~="engineering"]{display:none}
 
 /* Create */
 .create-layout{max-width:912px;margin:0}
@@ -190,7 +191,7 @@ select.tag-select[multiple]{min-height:180px;padding:8px;overflow-y:auto;backgro
 .chat-people::-webkit-scrollbar-thumb:hover{background-color:var(--teal)}
 .chat-people::-webkit-scrollbar-button{display:none;width:0;height:0}
 html:has(.chat-dock)::-webkit-scrollbar-button{display:none;width:0;height:0}
-.chat-person{min-width:0;display:flex;align-items:center;gap:14.4px;padding:12px 14.4px;border:3.6px solid transparent;border-radius:28.8px;background:#fff;color:var(--teal);cursor:pointer;transition:background .15s}
+.chat-person{min-width:0;margin-right:12px;display:flex;align-items:center;gap:14.4px;padding:12px 14.4px;border:3.6px solid transparent;border-radius:28.8px;background:#fff;color:var(--teal);cursor:pointer;transition:background .15s}
 .chat-person:hover{background:var(--pale)}.chat-person:active{background:var(--yellow)}
 .chat-person h3,.chat-person p{margin:0}.chat-person p{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .chat-person>span:last-child{flex:1;min-width:0}
@@ -207,16 +208,25 @@ body:has(#c9:checked) label[for=c9]{border-color:var(--yellow)}
 .chat-dock{position:fixed;inset:128px 0 0;z-index:30;pointer-events:none}
 .cw{position:absolute;inset:0 0 0 50%;display:flex;min-width:0;flex-direction:column;border-radius:0;background:transparent;visibility:hidden;opacity:0;transform:translateX(100%);pointer-events:none;transition:transform .35s ease,opacity .35s ease,visibility 0s linear .35s}
 .c:checked+.cw{visibility:visible;opacity:1;transform:translateX(0);pointer-events:auto;transition:transform .35s ease,opacity .35s ease,visibility 0s}
-.cw:has(.k:checked){bottom:auto;height:auto}.k:checked~.cw-body{display:none}
 .cw-head{flex:0 0 auto;display:flex;align-items:center;border-radius:19.2px 19.2px 0 0;background:#fff;color:var(--teal)}
-.cw-title{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:12px 16.8px;border-radius:19.2px 0 0 0;font-size:1.05rem;font-weight:700;cursor:pointer;transition:background .15s}
-.cw-title:hover{background:var(--pale)}
+.cw-title{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:12px 16.8px;border-radius:19.2px 0 0 0;font-size:1.05rem;font-weight:700}
 .cw .chat-avatar{width:43.2px;height:43.2px;flex-basis:43.2px}
+.chat-avatar{position:relative;cursor:help;outline-offset:3px;transition:box-shadow .15s}
+.chat-avatar:hover,.chat-avatar:focus-visible{box-shadow:0 0 0 3px var(--yellow-bright)}
+.chat-avatar:focus-visible{outline:3px solid var(--yellow-bright)}
+.chat-profile-preview{position:fixed;z-index:100;width:min(280px,calc(100vw - 24px));padding:16px;border-radius:20px;background:var(--teal);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.28);pointer-events:auto}
+.chat-profile-preview[hidden]{display:none}
+.chat-profile-preview-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.chat-profile-avatar{width:52px;height:52px;flex:0 0 52px;border-radius:50%;background:#fff url("../assets/icons/circle-user.svg") center/contain no-repeat}
+.chat-profile-preview h3{margin:0;font-size:1rem}
+.chat-profile-preview .profile-role{margin:2px 0 0;color:var(--yellow);font-size:.8rem}
+.chat-profile-preview p{margin:0;font-size:.84rem;line-height:1.45}
+.chat-profile-preview .profile-interests{margin-top:8px;color:rgba(255,255,255,.82)}
 .cw-close{width:52.8px;align-self:stretch;display:grid;place-items:center;border-radius:0 19.2px 0 0;font-size:1.2rem;cursor:pointer;transition:background .15s}
 .cw-close:hover{background:var(--yellow)}
 .cw svg{color:var(--brown)}
 .cw-body{flex:1;min-height:0;display:flex;flex-direction:column;padding:16.8px;overflow:hidden;background:var(--brown)}
-.message-list{flex:1;min-height:0;padding:4.8px 0;overflow-y:auto}
+.message-list{flex:1;min-height:0;margin-right:-3px;padding:4.8px 3px 4.8px 0;overflow-y:auto}
 .message{width:fit-content;max-width:85%;margin-bottom:14.4px;padding:12px 19.2px;border-radius:24px;background:#fff;color:var(--teal);font-size:1rem;line-height:1.5;transition:background .15s}
 .message:hover{background:var(--pale)}
 .message.sent{margin-left:auto;background:var(--yellow)}.message.sent:hover{background:var(--yellow-bright)}.message p{margin:3.6px 0 0}
